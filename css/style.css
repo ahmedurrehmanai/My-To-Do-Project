@@ -34,3 +34,24 @@ time { font-size: 14px; color: #4c6259; }
 .actions button { font-size: 13px; }
 .delete { color: #a72c28; border-color: #edc4c1; }
 footer { text-align: center; font-size: 13px; color: #526a61; padding: 0 15px 22px; }
+
+/* Tablet layout */
+@media (max-width: 800px) {
+  form { grid-template-columns: 1fr 1fr; }
+  .task { grid-template-columns: minmax(0, 1fr) 80px 100px; }
+  .actions { grid-column: 1 / -1; justify-content: flex-end; }
+}
+
+/* Mobile layout */
+@media (max-width: 540px) {
+  header { padding: 22px 12px; }
+  header h1 { font-size: 28px; }
+  main { margin: 15px auto; padding: 0 12px; }
+  .panel { padding: 15px; }
+  form { grid-template-columns: 1fr; }
+  .add { width: 100%; }
+  .task { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .task-name { grid-column: 1 / -1; }
+  time { justify-self: end; }
+  .actions { justify-content: flex-start; }
+}
